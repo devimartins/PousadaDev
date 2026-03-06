@@ -1,0 +1,49 @@
+/* Estilização da página de Quartos */
+
+.banner-quartos {
+  background-image: url('../assets/banner-quartos.jpg');
+}
+
+.container-quartos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.container-quartos img {
+  border-radius: 10px;
+  width: 30%;
+  max-width: 350px;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container-informacoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.container-informacoes h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #3d3d3d;
+}
+
+.lista-informacoes {
+  list-style: none;
+  text-align: center;
+}
+
+.lista-informacoes li {
+  padding: 8px 0;
+  font-size: 16px;
+  color: #555;
+}
